@@ -2,6 +2,58 @@
    EDITABLE DATA
    Change names, dates, timeline, photos, jokes and chat here.
 ========================================================= */
+/* =========================================
+   KLIVLENDICHAMIA GEORGIAN CONVERTER
+========================================= */
+
+const klivlendichamiaMap = {
+    "ა": "a",
+    "ბ": "b",
+    "გ": "g",
+    "დ": "d",
+    "ე": "e",
+    "ვ": "v",
+    "ზ": "z",
+    "თ": "T",
+    "ი": "i",
+    "კ": "k",
+    "ლ": "l",
+    "მ": "m",
+    "ნ": "n",
+    "ო": "o",
+    "პ": "p",
+    "ჟ": "J",
+    "რ": "r",
+    "ს": "s",
+    "ტ": "t",
+    "უ": "u",
+    "ფ": "f",
+    "ქ": "q",
+    "ღ": "R",
+    "ყ": "y",
+    "შ": "S",
+    "ჩ": "C",
+    "ც": "c",
+    "ძ": "Z",
+    "წ": "w",
+    "ჭ": "W",
+    "ხ": "x",
+    "ჯ": "j",
+    "ჰ": "h"
+};
+
+function convertKlivlendichamia(text) {
+    return [...text]
+        .map(char => klivlendichamiaMap[char] ?? char)
+        .join("");
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".klivlendichamia").forEach(element => {
+        element.textContent = convertKlivlendichamia(element.textContent);
+    });
+});
+
 
 const websiteData = {
     names: {
@@ -513,3 +565,4 @@ function initScrollReveal() {
 
     targets.forEach(target => observer.observe(target));
 }
+
