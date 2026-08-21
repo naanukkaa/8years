@@ -9,7 +9,7 @@
 
 @font-face {
     font-family: "Geo Script";
-    src: url("../fonts/geo_script.ttf") format("truetype");
+    src: url("fonts/geo_script.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -17,7 +17,7 @@
 
 @font-face {
     font-family: "LS Knight";
-    src: url("../fonts/klivlendichamia-80648378880.ttf") format("truetype");
+    src: url("fonts/klivlendichamia-80648378880.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -25,7 +25,7 @@
 
 @font-face {
     font-family: "Eurostile GEO";
-    src: url("../fonts/Eurostile GEO_Mt.ttf") format("truetype");
+    src: url("fonts/Eurostile GEO_Mt.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
