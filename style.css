@@ -2510,3 +2510,848 @@ footer{
 .four-am-polaroid-3 {
     z-index: 21 !important;
 }
+
+
+
+
+
+/* =========================================================
+   📱 iPHONE / MOBILE RESPONSIVE
+   Optimized for:
+   iPhone 13 / 14 / 15
+   390px, 393px, 430px
+========================================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* =====================================================
+       GLOBAL
+    ===================================================== */
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    body {
+        font-size: 16px;
+    }
+
+    section {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .page-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 70px 18px;
+        margin: 0 auto;
+    }
+
+    .page-container-narrow {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+
+    /* =====================================================
+       GENERAL TYPOGRAPHY
+    ===================================================== */
+
+    .section-title {
+        font-size: clamp(28px, 9vw, 36px);
+        line-height: 1.15;
+        margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 40px;
+    }
+
+    .eyebrow-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+        margin-bottom: 12px;
+    }
+
+
+    /* =====================================================
+       BUTTON
+    ===================================================== */
+
+    .btn-scrapbook {
+        max-width: calc(100vw - 40px);
+        padding: 13px 20px;
+        font-size: 15px;
+        gap: 8px;
+    }
+
+
+    /* =====================================================
+       OPENING
+    ===================================================== */
+
+    .opening {
+        min-height: 100svh;
+        padding: 30px 16px;
+    }
+
+    .opening-content {
+        width: 100%;
+        padding: 0;
+    }
+
+    .opening-line {
+        font-size: clamp(22px, 6vw, 28px);
+        line-height: 1.3;
+        margin-bottom: 14px;
+    }
+
+    .opening-time {
+        font-size: clamp(72px, 23vw, 105px);
+        line-height: .9;
+        margin: -10px 0 5px;
+    }
+
+    .opening-title {
+        font-size: 16px;
+        line-height: 1.5;
+        margin: 0 auto 28px;
+        max-width: 300px;
+    }
+
+    .scroll-hint {
+        bottom: 20px;
+        font-size: 10px;
+    }
+
+    .scroll-hint-line {
+        height: 28px;
+    }
+
+
+    /* =====================================================
+       HERO
+    ===================================================== */
+
+    .hero {
+        padding-top: 0;
+    }
+
+    .hero .page-container {
+        min-height: auto;
+        padding: 80px 18px 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-text-block {
+        width: 100%;
+        max-width: 350px;
+        order: 1;
+    }
+
+    .hero-title {
+        font-size: clamp(36px, 11vw, 48px);
+        line-height: 1.08;
+        margin: 10px 0 18px;
+    }
+
+    .hero-subtitle {
+        font-size: 17px;
+        line-height: 1.55;
+    }
+
+    /* Turn floating desktop decorations into
+       a clean vertical scrapbook layout */
+
+    .hero-polaroid-1,
+    .hero-polaroid-2,
+    .hero-polaroid-3,
+    .hero-note-1,
+    .hero-note-2,
+    .hero-note-3,
+    .hero-sticker-1,
+    .hero-sticker-2,
+    .hero-washi {
+        position: relative;
+        inset: auto;
+    }
+
+    .hero-polaroid-1,
+    .hero-polaroid-2,
+    .hero-polaroid-3 {
+        width: min(72vw, 250px);
+        margin: 24px auto;
+    }
+
+    .hero-polaroid-1 img {
+        height: min(72vw, 250px);
+    }
+
+    .hero-polaroid-2 img {
+        height: min(68vw, 235px);
+    }
+
+    .hero-polaroid-3 img {
+        height: min(70vw, 240px);
+    }
+
+    .hero-polaroid-1 {
+        order: 2;
+    }
+
+    .hero-note-1,
+    .hero-note-2,
+    .hero-note-3 {
+        width: min(75vw, 280px);
+        max-width: 280px;
+        margin: 20px auto;
+    }
+
+    .hero-note-1 {
+        order: 3;
+    }
+
+    .hero-polaroid-2 {
+        order: 4;
+    }
+
+    .hero-note-2 {
+        order: 5;
+    }
+
+    .hero-polaroid-3 {
+        order: 6;
+    }
+
+    .hero-note-3 {
+        order: 7;
+    }
+
+    .hero-sticker-1,
+    .hero-sticker-2 {
+        position: absolute;
+        margin: 0;
+        font-size: 25px;
+    }
+
+    .hero-sticker-1 {
+        top: 30px;
+        right: 20px;
+    }
+
+    .hero-sticker-2 {
+        bottom: 80px;
+        left: 20px;
+    }
+
+    .hero-washi {
+        display: none;
+    }
+
+
+    /* =====================================================
+       TIMELINE
+    ===================================================== */
+
+    .timeline-track {
+        width: calc(100% - 10px);
+        max-width: none;
+        padding-left: 22px;
+        margin-left: 5px;
+        border-left-width: 2px;
+    }
+
+    .timeline-item {
+        padding-left: 14px;
+        margin-bottom: 42px;
+    }
+
+    .timeline-item::before {
+        left: -30px;
+        top: 5px;
+        width: 11px;
+        height: 11px;
+        border-width: 2px;
+    }
+
+    .timeline-year {
+        font-size: 20px;
+        padding: 4px 11px;
+    }
+
+    .timeline-text {
+        font-size: 18px;
+        line-height: 1.5;
+        max-width: 100%;
+    }
+
+
+    /* =====================================================
+       PHOTO COLLAGE
+    ===================================================== */
+
+    .photo-collage {
+        width: 100%;
+        gap: 28px 12px;
+        padding: 10px 0 30px;
+    }
+
+    .collage-item {
+        width: calc(50% - 8px);
+        max-width: 175px;
+        padding: 8px 8px 32px;
+    }
+
+    .collage-item img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    .collage-item .collage-note {
+        display: none;
+    }
+
+
+    /* =====================================================
+       INSIDE JOKES
+    ===================================================== */
+
+    .jokes-section h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .jokes-section p {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+    .jokes-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        width: 100%;
+    }
+
+    .joke-card {
+        width: 100%;
+        padding: 22px 16px;
+    }
+
+    .joke-card-quote {
+        font-size: 23px;
+        line-height: 1.35;
+    }
+
+    .joke-card-hint {
+        font-size: 12px;
+    }
+
+
+    /* =====================================================
+       GREECE
+    ===================================================== */
+
+    .greece-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .greece-photos {
+        gap: 12px;
+        width: 100%;
+    }
+
+    .greece-polaroid-1 {
+        width: min(47vw, 190px);
+    }
+
+    .greece-polaroid-1 img {
+        height: min(52vw, 220px);
+    }
+
+    .greece-polaroid-2 {
+        width: min(43vw, 175px);
+        margin-top: 25px;
+    }
+
+    .greece-polaroid-2 img {
+        height: min(47vw, 200px);
+    }
+
+    .distance-line {
+        font-size: 17px;
+    }
+
+    .distance-track {
+        height: 100px;
+    }
+
+    .distance-label {
+        left: 16px;
+        font-size: 14px;
+    }
+
+    .greece-notes {
+        gap: 16px;
+    }
+
+    .greece-notes .note {
+        max-width: 160px;
+        font-size: 18px;
+    }
+
+
+    /* =====================================================
+       GROUP CHAT
+    ===================================================== */
+
+    .chat-section h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .phone-frame {
+        width: min(100%, 350px);
+        padding: 10px;
+        border-radius: 26px;
+    }
+
+    .phone-notch {
+        top: 10px;
+        width: 76px;
+        height: 16px;
+    }
+
+    .phone-chat-header {
+        padding: 23px 15px 12px;
+        border-radius: 17px 17px 0 0;
+    }
+
+    .phone-chat-title {
+        font-size: 14px;
+    }
+
+    .phone-chat-status {
+        font-size: 10px;
+    }
+
+    .phone-chat-body {
+        height: 390px;
+        padding: 12px;
+        border-radius: 0 0 17px 17px;
+    }
+
+    .chat-bubble {
+        max-width: 84%;
+        font-size: 13.5px;
+        padding: 9px 12px;
+    }
+
+
+    /* =====================================================
+       MUSIC / CASSETTE
+    ===================================================== */
+
+    .cassette-scene {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .cassette-player {
+        width: 100%;
+        padding: 18px 16px 24px;
+        border-radius: 14px;
+    }
+
+    .cassette-slot {
+        min-height: 120px;
+        padding: 12px;
+    }
+
+    .cassette {
+        width: min(72vw, 260px);
+        height: min(42vw, 150px);
+    }
+
+    .cassette-reel-left {
+        left: 9%;
+    }
+
+    .cassette-reel-right {
+        right: 9%;
+    }
+
+    .cassette-window {
+        left: 28%;
+        right: 28%;
+    }
+
+    .music-player {
+        width: 100%;
+        padding: 16px;
+        margin-top: 24px;
+    }
+
+    .music-player-row {
+        gap: 10px;
+    }
+
+    .music-title {
+        font-size: 13px;
+    }
+
+    .soundwave {
+        display: none;
+    }
+
+    .music-progress-row {
+        gap: 7px;
+    }
+
+
+    /* =====================================================
+       8 YEARS
+    ===================================================== */
+
+    .big-number-section {
+        padding: 40px 0;
+    }
+
+    .big-number-wrap {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .big-number {
+        font-size: clamp(150px, 45vw, 190px);
+        line-height: .9;
+    }
+
+    .big-number-words {
+        font-size: clamp(24px, 7vw, 30px);
+    }
+
+    .years-list {
+        width: 100%;
+        max-width: 330px;
+        gap: 10px;
+    }
+
+    .years-list li {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+
+    /* =====================================================
+       04:00 AM
+    ===================================================== */
+
+    .four-am-section .page-container {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .moon {
+        width: 55px;
+        height: 55px;
+        top: 30px;
+        right: 9%;
+    }
+
+    .four-am-clock {
+        font-size: clamp(62px, 20vw, 82px);
+        line-height: 1;
+        margin-bottom: 28px;
+    }
+
+    .four-am-line {
+        font-size: clamp(21px, 6vw, 27px);
+        line-height: 1.45;
+        margin-bottom: 12px;
+    }
+
+    .four-am-you {
+        font-size: clamp(34px, 11vw, 46px);
+        line-height: 1.1;
+        margin: 28px 0 45px;
+    }
+
+    /*
+       IMPORTANT:
+       Desktop uses 3 photos in one row.
+       Mobile uses a vertical scrapbook stack.
+    */
+
+    .four-am-photos {
+        width: 100%;
+        min-height: 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .four-am-photos .polaroid {
+        width: min(75vw, 280px);
+        margin: 0;
+    }
+
+    .four-am-photos img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1.08;
+        object-fit: cover;
+    }
+
+    .four-am-polaroid-1,
+    .four-am-polaroid-2,
+    .four-am-polaroid-3 {
+        width: min(75vw, 280px);
+    }
+
+    .four-am-polaroid-1 img,
+    .four-am-polaroid-2 img,
+    .four-am-polaroid-3 img {
+        height: auto;
+        aspect-ratio: 1 / 1.08;
+    }
+
+    .four-am-polaroid-1 {
+        transform: rotate(-4deg);
+    }
+
+    .four-am-polaroid-2 {
+        transform: rotate(3deg);
+    }
+
+    .four-am-polaroid-3 {
+        transform: rotate(-2deg);
+    }
+
+    .polaroid-caption {
+        font-size: 18px;
+    }
+
+
+    /* =====================================================
+       FINAL POLAROID
+    ===================================================== */
+
+    .final-line {
+        font-size: clamp(28px, 8vw, 38px);
+        line-height: 1.3;
+    }
+
+    .final-sub {
+        font-size: 20px;
+        line-height: 1.4;
+        margin-bottom: 40px;
+    }
+
+    .welcomeNameLabel {
+        font-size: 30px;
+    }
+
+    .empty-polaroid-wrap {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .empty-polaroid {
+        width: min(86vw, 340px);
+        padding: 14px 14px 48px;
+    }
+
+    .empty-polaroid-inner {
+        height: min(70vw, 270px);
+    }
+
+    .empty-polaroid-icon {
+        font-size: 40px;
+    }
+
+    .empty-polaroid-text {
+        font-size: 17px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .empty-polaroid-caption {
+        font-size: 16px;
+        bottom: 14px;
+    }
+
+    .final-now-line {
+        font-size: 23px;
+        line-height: 1.4;
+    }
+
+    .final-welcome-line {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+
+    /* =====================================================
+       FOOTER
+    ===================================================== */
+
+    footer {
+        height: auto;
+    }
+
+    .final-footer {
+        padding-bottom: 45px;
+    }
+
+    .footer-line {
+        font-size: clamp(28px, 8vw, 38px);
+        line-height: 1.25;
+    }
+
+    .footer-quote {
+        font-size: 21px;
+        line-height: 1.5;
+        margin: 22px auto;
+        max-width: 330px;
+    }
+
+    .footer-welcome {
+        font-size: 23px;
+        line-height: 1.4;
+    }
+
+    .footer-trio {
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .footer-credit {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .footer-btn {
+        margin-top: 30px;
+        font-size: 23px;
+    }
+
+
+    /* =====================================================
+       MOBILE ANIMATIONS
+       Don't let desktop transforms break the layout.
+    ===================================================== */
+
+    .hero-polaroid-1,
+    .hero-polaroid-2,
+    .hero-polaroid-3 {
+        transform: rotate(0deg);
+    }
+
+    .hero-note-1,
+    .hero-note-2,
+    .hero-note-3 {
+        transform: rotate(0deg);
+    }
+
+    .collage-item {
+        animation:
+            collageAppear .7s cubic-bezier(.22,1,.36,1) forwards,
+            collageFloat 7s ease-in-out infinite;
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   iPhone SE / older small screens
+========================================================= */
+
+@media screen and (max-width: 375px) {
+
+    .page-container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .opening-line {
+        font-size: 22px;
+    }
+
+    .opening-time {
+        font-size: 72px;
+    }
+
+    .hero-title {
+        font-size: 34px;
+    }
+
+    .hero-subtitle {
+        font-size: 15px;
+    }
+
+    .timeline-text {
+        font-size: 17px;
+    }
+
+    .collage-item {
+        width: calc(50% - 6px);
+    }
+
+    .four-am-line {
+        font-size: 20px;
+    }
+
+    .four-am-polaroid-1,
+    .four-am-polaroid-2,
+    .four-am-polaroid-3 {
+        width: 78vw;
+    }
+
+    .phone-frame {
+        border-radius: 22px;
+    }
+
+    .phone-chat-body {
+        height: 350px;
+    }
+}
+
+
+/* =========================================================
+   iPHONE LANDSCAPE
+========================================================= */
+
+@media screen and (max-width: 900px) and (orientation: landscape) {
+
+    .opening {
+        min-height: 100svh;
+    }
+
+    .opening-time {
+        font-size: 80px;
+    }
+
+    .scroll-hint {
+        display: none;
+    }
+
+    .hero .page-container {
+        padding-top: 60px;
+    }
+}
