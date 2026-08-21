@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>8 წელი. სამი გოგო. ერთი ღამე.</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&family=Caveat:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap"
+        rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="//cdn.web-fonts.ge/fonts/bpg-arial-caps/css/bpg-arial-caps.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============================================
+         01 — OPENING
+    ============================================= -->
+
+    <section class="opening" id="opening">
+
+        <div class="opening-paper-texture"></div>
+
+        <div class="opening-content">
+
+            <p class="opening-line" data-line="1">
+                8 წელი.
+            </p>
+
+            <p class="opening-line" data-line="2">
+                3 გოგო.
+            </p>
+
+            <p class="opening-line" data-line="3">
+                ათასობით მოგონება.
+            </p>
+
+            <p class="opening-line" data-line="4">
+                და ერთი ღამე&hellip;
+            </p>
+
+            <p class="opening-line opening-time" data-line="5">
+                05:00
+            </p>
+
+            <p class="opening-line opening-title" data-line="6">
+                ჩვენი ამბავი
+            </p>
+
+            <button
+                class="btn-scrapbook opening-btn"
+                id="openScrapbookBtn"
+                data-line="7"
+            >
+                გახსენით
+
+                <span class="scrapbook-label">
+                    scrapbook
+                </span>
+
+                <span class="arrow">
+                    →
+                </span>
+            </button>
+
+        </div>
+
+        <div class="scroll-hint">
+            <span>ასქროლე</span>
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+         02 — HERO / FIRST SCRAPBOOK PAGE
+    ============================================= -->
+
+    <section class="hero" id="hero">
+
+        <div class="page-container">
+
+            <div class="tape tape-1" aria-hidden="true"></div>
+            <div class="tape tape-2" aria-hidden="true"></div>
+
+            <div
+                class="sticker sticker-heart hero-sticker-1"
+                aria-hidden="true"
+            >
+                ♡
+            </div>
+
+            <div
+                class="sticker sticker-star hero-sticker-2"
+                aria-hidden="true"
+            >
+                ✦
+            </div>
+
+
+            <div class="note note-rotate-left hero-note-1">
+                <p>„აქ ყველაფერი დაიწყო.“</p>
+            </div>
+
+            <div class="note note-rotate-right hero-note-2">
+                <p>„ვერავინ წარმოიდგენდა“</p>
+            </div>
+
+
+            <div class="polaroid hero-polaroid-1">
+                <img
+                    src="images/memories/memory-01.jpg"
+                    alt="მოგონება 1"
+                >
+            </div>
+
+            <div class="polaroid hero-polaroid-2">
+                <img
+                    src="images/memories/memory-02.jpg"
+                    alt="მოგონება 2"
+                >
+            </div>
+
+            <div class="polaroid hero-polaroid-3">
+                <img
+                    src="images/memories/memory-03.jpg"
+                    alt="მოგონება 3"
+                >
+            </div>
+
+
+            <div class="hero-text-block">
+
+                <span class="eyebrow-label">
+                    05:00 AM &mdash; 22.VIII.2026
+                </span>
+
+                <h1 class="hero-title">
+                    8 წელი.<br>
+                    ისევ ჩვენ.
+                </h1>
+
+                <p class="hero-subtitle">
+                    სამი გოგო, ერთი მეგობრობა და იმდენი მოგონება,
+                    <br class="d-none d-md-block">
+                    რომ ერთ
+
+                    <span class="scrapbook-label">
+                        scrapbook
+                    </span>
+
+                    -ში ვერ ჩაეტია.
+                </p>
+
+            </div>
+
+
+            <div class="note note-rotate-left hero-note-3">
+                <p>„8 წლის შემდეგაც აქ ვართ.“</p>
+            </div>
+
+            <div
+                class="washi-strip hero-washi"
+                aria-hidden="true"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+         03 — 8-YEAR TIMELINE
+    ============================================= -->
+
+    <section class="timeline-section" id="timeline">
+
+        <div class="page-container">
+
+            <span class="eyebrow-label eyebrow-center">
+                დროის ხაზი
+            </span>
+
+            <h2 class="section-title">
+                8 წელი, წელიწადში ერთხელ
+            </h2>
+
+            <div
+                class="timeline-track"
+                id="timelineTrack"
+            >
+                <!-- Populated by script.js from the timeline array -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+         04 — PHOTO SCRAPBOOK
+    ============================================= -->
+
+    <section class="photo-scrapbook" id="photos">
+
+        <div class="page-container">
+
+            <span class="eyebrow-label eyebrow-center">
+                მოგონებები
+            </span>
+
+            <h2 class="section-title">
+                ფოტოების გვერდი
+            </h2>
+
+            <p class="section-subtitle">
+                ყოველი ფოტო ერთი დღეა, რომელიც ისევ გვახსოვს.
+            </p>
+
+            <div
+                class="photo-collage"
+                id="photoCollage"
+            >
+                <!-- Populated by script.js from the photos array -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+         06 — INSIDE JOKES
+    ============================================= -->
+
+    <section class="jokes-section" id="jokes">
+
+        <div class="page-container">
+
+            <span class="eyebrow-label eyebrow-center">
+                ჩვენი კოდები
+            </span>
+
+            <h2 class="section-title">
+                Inside Jokes
+            </h2>
+
+            <p class="section-subtitle">
+                daaWire qaRalds &mdash; TiToeuls Tavisi istoria aqvs.
+            </p>
+
+            <div class="jokes-grid" id="jokesGrid">
+                <!-- Populated by script.js from the memories array -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Joke / Memory Modal -->
+
+    <div
+        class="modal fade scrap-modal"
+        id="memoryModal"
+        tabindex="-1"
+        aria-labelledby="memoryModalLabel"
+        aria-hidden="true"
+    >
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5
+                        class="modal-title"
+                        id="memoryModalLabel"
+                    >
+                        &nbsp;
+                    </h5>
+
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="დახურვა"
+                    ></button>
+
+                </div>
+
+                <div
+                    class="modal-body"
+                    id="memoryModalBody"
+                >
+                    &nbsp;
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ============================================
+         07 — GREECE
+    ============================================= -->
+
+    <section class="greece-section" id="greece">
+
+        <div class="page-container">
+
+            <span class="eyebrow-label eyebrow-center">
+                საბერძნეთი
+            </span>
+
+            <h2 class="section-title">
+                მერე ერთი ჩვენგანი საბერძნეთში წავიდა
+            </h2>
+
+            <div class="greece-content">
+
+                <div class="greece-photos">
+
+                    <div class="polaroid greece-polaroid-1">
+
+                        <img
+                            src="images/greece/greece-01.jpg"
+                            alt="საბერძნეთი 1"
+                        >
+                    </div>
+
+
+                    <div class="polaroid greece-polaroid-2">
+
+                        <img
+                            src="images/greece/greece-02.jpg"
+                            alt="საბერძნეთი 2"
+                        >
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="distance-line"
+                    aria-hidden="true"
+                >
+
+                    <span class="distance-flag">
+                        საქართველო&nbsp;
+                    </span>
+
+                    <div class="distance-track">
+
+                        <div class="distance-dot"></div>
+
+                        <span class="distance-label">
+                            ბევრი კილომეტრი
+                        </span>
+
+                    </div>
+
+                    <span class="distance-flag">
+                        საბერძნეთი&nbsp;
+                    </span>
+
+                </div>
+
+
+                <div class="greece-notes">
+
+                    <div class="note note-rotate-left">
+                        <p>
+                            „კილომეტრებმა ვერ გვიშველა.“
+                        </p>
+                    </div>
+
+                    <div class="note note-rotate-right">
+                        <p>
+                            „საბერძნეთში წავიდა, მაგრამ group chat-იდან ვერ გაქრა.“
+                        </p>
+                    </div>
+
+                    <div class="note note-rotate-left">
+                        <p>
+                            „შორს იყო, მაგრამ მაინც ჩვენთან.“
+                        </p>
+                    </div>
+
+                    <div class="note note-rotate-right">
+                        <p>
+                            „ვინ თქვა, რომ მანძილი რამეს შეცვლის?“
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+         08 — GROUP CHAT
+    ============================================= -->
+
+    <section class="chat-section" id="chat">
+
+        <div class="page-container page-container-narrow">
+
+            <span class="eyebrow-label eyebrow-center">
+                იმ ღამის ჩატი
+            </span>
+
+            <h2 class="section-title">
+                Group Chat &mdash; „სამეული 💛“
+            </h2>
+
+            <div class="phone-frame">
+
+                <div
+                    class="phone-notch"
+                    aria-hidden="true"
+                ></div>
+
+                <div class="phone-chat-header">
+
+                    <span class="phone-chat-title">
+                        🤫🤫🤫
+                    </span>
+
+                    <span class="phone-chat-status">
+                        ონლაინ
+                    </span>
+
+                </div>
+
+                <div
+                    class="phone-chat-body"
+                    id="chatBody"
+                >
+                    <!-- Populated sequentially by script.js from the chatMessages array -->
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+         09 — MUSIC / CASSETTE
+    ============================================= -->
+
+    <section class="music-section" id="music">
+
+        <div class="page-container">
+
+            <span class="eyebrow-label eyebrow-center">
+                ჩვენი სიმღერა
+            </span>
+
+            <h2 class="section-title">
+                ერთი სიმღერა, 8 წლის ხმა
+            </h2>
+
+
+            <div
+                class="cassette-scene"
+                id="cassetteScene"
+            >
+
+                <!-- Cassette Player -->
+
+                <div
+                    class="cassette-player"
+                    aria-hidden="true"
+                >
+
+                    <div class="cassette-player-top">
+
+                        <div class="cassette-player-vents">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="cassette-slot">
+
+                        <div
+                            class="cassette"
+                            id="cassetteEl"
+                        >
+
+                            <div class="cassette-label">
+
+                                <span
+                                    class="cassette-label-title"
+                                    id="cassetteSongTitle"
+                                >
+                                    ჩვენი სიმღერა
+                                </span>
+
+                                <span class="cassette-label-sub">
+                                    SIDE&nbsp;A
+                                </span>
+
+                            </div>
+
+
+                            <div
+                                class="cassette-reel cassette-reel-left"
+                                id="reelLeft"
+                            ></div>
+
+                            <div
+                                class="cassette-reel cassette-reel-right"
+                                id="reelRight"
+                            ></div>
+
+                            <div class="cassette-window"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="cassette-player-controls">
+
+                        <div class="cassette-lever"></div>
+                        <div class="cassette-lever"></div>
+                        <div class="cassette-lever cassette-lever-wide"></div>
+                        <div class="cassette-lever"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Autoplay fallback -->
+
+                <button
+                    class="btn-scrapbook autoplay-fallback-btn d-none"
+                    id="autoplayFallbackBtn"
+                >
+                    ▶ ჩართე ჩვენი სიმღერა
+                </button>
+
+
+                <!-- Music Player -->
+
+                <div
+                    class="music-player"
+                    id="musicPlayer"
+                >
+
+                    <div class="music-player-row">
+
+                        <button
+                            class="music-play-btn"
+                            id="playPauseBtn"
+                            aria-label="დაკვრა"
+                        >
+
+                            <!-- Play -->
+
+                            <svg
+                                id="playIcon"
+                                viewBox="0 0 24 24"
+                                width="18"
+                                height="18"
+                            >
+                                <path
+                                    d="M6 4l14 8-14 8V4z"
+                                    fill="currentColor"
+                                />
+                            </svg>
+
+
+                            <!-- Pause -->
+
+                            <svg
+                                id="pauseIcon"
+                                viewBox="0 0 24 24"
+                                width="18"
+                                height="18"
+                                class="d-none"
+                            >
+
+                                <rect
+                                    x="5"
+                                    y="4"
+                                    width="4"
+                                    height="16"
+                                    fill="currentColor"
+                                />
+
+                                <rect
+                                    x="15"
+                                    y="4"
+                                    width="4"
+                                    height="16"
+                                    fill="currentColor"
+                                />
+
+                            </svg>
+
+                        </button>
+
+
+                        <div class="music-info">
+
+                            <span class="music-note-icon">
+                                ♫
+                            </span>
+
+                            <span
+                                class="music-title"
+                                id="musicTitleLabel"
+                            >
+                                ჩვენი სიმღერა
+                            </span>
+
+                        </div>
+
+
+                        <div
+                            class="soundwave"
+                            id="soundwave"
+                            aria-hidden="true"
+                        >
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="music-progress-row">
+
+                        <span
+                            class="music-time"
+                            id="currentTime"
+                        >
+                            00:00
+                        </span>
+
+                        <input
+                            type="range"
+                            class="music-progress"
+                            id="progressBar"
+                            value="0"
+                            min="0"
+                            max="100"
+                            aria-label="სიმღერის პროგრესი"
+                        >
+
+                        <span
+                            class="music-time"
+                            id="durationTime"
+                        >
+                            00:00
+                        </span>
+
+                    </div>
+
+
+                    <div class="music-volume-row">
+
+                        <span class="volume-icon">
+                            🔈
+                        </span>
+
+                        <input
+                            type="range"
+                            class="music-volume"
+                            id="volumeBar"
+                            value="70"
+                            min="0"
+                            max="100"
+                            aria-label="ხმის სიმაღლე"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Replace friendship.mp3 with your song -->
+
+            <audio
+                id="backgroundMusic"
+                loop
+                preload="none"
+            >
+                <source
+                    src="music/friendship.mp3"
+                    type="audio/mpeg"
+                >
+            </audio>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+         10 — 8 YEARS OF US
+    ============================================= -->
+
+    <section
+        class="big-number-section"
+        id="eightYears"
+    >
+
+        <div class="page-container">
+
+            <div class="big-number-wrap">
+
+                <span
+                    class="big-number"
+                    id="bigEight"
+                >
+                    8
+                </span>
+
+                <div class="big-number-words">
+                    <span>წელი</span>
+                </div>
+
+            </div>
+
+
+            <ul class="years-list">
+                <li>8 weli sicilis</li>
+                <li>8 weli saidumloebebis</li>
+                <li>8 weli Cxubebis</li>
+                <li>8 weli Serigebebis</li>
+                <li>8 weli fotoebis</li>
+                <li>8 weli uazro saubrebis</li>
+                <li>8 weli erTad gazrdis</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+   <!-- ============================================
+        11 — 04:00 AM
+    ============================================= -->
+    <section class="four-am-section" id="reunion">
+
+        <div class="night-sky" aria-hidden="true">
+            <div class="stars"></div>
+            <div class="moon"></div>
+        </div>
+
+        <div class="page-container">
+
+            <span class="eyebrow-label eyebrow-center eyebrow-light">
+                კლიმაქსი
+            </span>
+
+            <span class="four-am-clock">
+                05:00
+            </span>
+
+            <p class="four-am-line" data-reveal>
+                „ამ დროს სხვებს ეძინათ.“
+            </p>
+
+            <p class="four-am-line" data-reveal>
+                „ჩვენ კი გელოდებოდით.“
+            </p>
+
+            <p class="four-am-line" data-reveal>
+                „იმიტომ, რომ 8 წლის მეგობრობას ჩვეულებრივი დახვედრა არ ეკადრება.“
+            </p>
+
+            <h2 class="four-am-you" data-reveal>
+                შენ.
+            </h2>
+
+            <div class="four-am-photos">
+
+                <div class="polaroid four-am-polaroid-1 polaroid-dark">
+                    <img
+                        src="./images/reunion/road.jpg"
+                        alt="გზა ღამით"
+                    >
+                    <span class="polaroid-caption">
+                        Sens lodinSi
+                    </span>
+                </div>
+
+                <div class="polaroid four-am-polaroid-2 polaroid-dark">
+                    <img
+                        src="./images/reunion/waiting.jpg"
+                        alt="ორი გოგო ელოდება"
+                    >
+                    <span class="polaroid-caption">
+                        🩷
+                    </span>
+                </div>
+
+                <div class="polaroid four-am-polaroid-3 polaroid-dark">
+                    <img
+                        src="./images/reunion/night.jpg"
+                        alt="ღამის დეტალი"
+                    >
+                    <span class="polaroid-caption">
+                        🩷
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ============================================
+         12 — THE EMPTY POLAROID
+    ============================================= -->
+
+    <section
+        class="final-polaroid-section"
+        id="finalPolaroid"
+    >
+
+        <div class="page-container">
+
+            <h2
+                class="final-line"
+                data-reveal
+            >
+                „ყველაზე მნიშვნელოვანი ფოტო ჯერ არ გვაქვს.“
+            </h2>
+
+            <p
+                class="final-sub"
+                data-reveal
+            >
+                „იმიტომ, რომ ეს ფოტო ამ ღამეს უნდა გადავიღოთ.“
+            </p>
+
+
+            <div
+                class="empty-polaroid-wrap"
+                data-reveal
+            >
+
+                <div class="empty-polaroid">
+
+                    <!--
+                        After the reunion, replace this
+                        placeholder with:
+
+                        <img
+                            src="images/reunion/final-photo.jpg"
+                            alt="სამივე მეგობარი ერთად"
+                        >
+                    -->
+
+                    <div class="empty-polaroid-inner">
+
+                        <span class="empty-polaroid-icon">
+                            📷
+                        </span>
+
+                        <span class="empty-polaroid-text">
+                            PHOTO COMING&hellip;
+                        </span>
+
+                    </div>
+
+
+                    <span
+                        class="polaroid-caption empty-polaroid-caption"
+                    >
+                        05:00
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <h3
+                class="final-now-line"
+                data-reveal
+            >
+                „ახლა უკვე შენთან ერთად.“
+            </h3>
+
+
+            <p class="final-welcome-line" data-reveal>
+                „კეთილი იყოს შენი დაბრუნება სახლში,
+                <span class="welcomeNameLabel">taso</span> 🩷“
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================================
+         FINAL MESSAGE / FOOTER
+    ============================================= -->
+
+    <footer
+        class="final-footer"
+        id="footer"
+    >
+
+        <div class="page-container page-container-narrow">
+
+            <p
+                class="footer-line"
+                data-reveal
+            >
+                8 წელი გავიდა.
+            </p>
+
+            <p
+                class="footer-line"
+                data-reveal
+            >
+                კიდევ ბევრი დაგვრჩა.
+            </p>
+
+
+            <blockquote class="footer-quote" data-reveal>
+                „Tu 8 wlis Semdegac ki vdgavarT dilis 5 saaTze mxolod imitom, rom erTmaneTs SevxvdeT, mgoni raRacas sworad vakeTebT"
+            </blockquote>
+
+
+            <h2
+                class="footer-welcome"
+                data-reveal
+            >
+                „კეთილი იყოს შენი დაბრუნება ❤️“
+            </h2>
+
+            <button
+                class="btn-scrapbook footer-btn"
+                id="confettiBtn"
+                data-reveal
+            >
+                დააჭირე სურპრიზისთვის
+
+                <span class="arrow">
+                    →
+                </span>
+            </button>
+
+
+            <p class="footer-credit">
+                scrapbook &middot;
+                LIZI &middot;
+                MZIKO &middot;
+                TASO &middot;
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Confetti -->
+
+    <canvas
+        id="confettiCanvas"
+        aria-hidden="true"
+    ></canvas>
+
+
+    <!-- Bootstrap 5 JS Bundle -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
