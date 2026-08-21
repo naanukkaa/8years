@@ -2852,13 +2852,14 @@ footer{
     }
 
     .joke-card-quote {
-        font-size: 20px;
+        font-size: 16px;
         line-height: 1.35;
         font-family: "bpg arial caps", sans-serif;
     }
 
     .joke-card-hint {
         font-size: 12px;
+        font-family: "bpg arial caps", sans-serif;
     }
 
 
@@ -2907,7 +2908,7 @@ footer{
     }
 
     .greece-notes {
-        gap: 16px;
+        gap: 12px;
     }
 
     .greece-notes .note {
