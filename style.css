@@ -2908,12 +2908,13 @@ footer{
     }
 
     .greece-notes {
-        gap: 12px;
+        gap: 16px;
     }
 
     .greece-notes .note {
         max-width: 160px;
-        font-size: 14px;
+        padding: 10px;
+        font-size: 12px;
     }
 
 
